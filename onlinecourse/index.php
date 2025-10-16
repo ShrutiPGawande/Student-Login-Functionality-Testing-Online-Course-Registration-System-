@@ -74,7 +74,7 @@ header("location:http:index.php");
             <div class="row">
                 <div class="col-md-6">
                      <label>Enter Reg no : </label>
-                        <input type="text" name="regno" class="form-control"  />
+                        <input type="text" name="regno" id="regno" class="form-control"  />
                         <label>Enter Password :  </label>
                         <input type="password" name="password" class="form-control"  />
                         <hr />

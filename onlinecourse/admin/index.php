@@ -72,7 +72,7 @@ exit();
             <div class="row">
                 <div class="col-md-6">
                      <label>Enter Username : </label>
-                        <input type="text" name="username" class="form-control" required />
+                        <input type="text" name="username" id="regno" class="form-control" required />
                         <label>Enter Password :  </label>
                         <input type="password" name="password" class="form-control" required />
                         <hr />
